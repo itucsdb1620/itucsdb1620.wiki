@@ -6,6 +6,8 @@
 ![milestone4first](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/milestone_4_mehmet/1-current_culture_page.png)
 Figure 4.1. Culture page 
 
+***
+
 ![milestone4second](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/milestone_4_mehmet/2-detail_of_places.png)
 Figure 4.2. Detail page of places
 

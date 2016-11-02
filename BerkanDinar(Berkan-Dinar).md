@@ -10,12 +10,12 @@ Figure 4.1. Entertainment page
 ***
 
 ![milestone4second](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_4_Berkan/Insert.png)
-Figure 4.2. Anfter Insert of Balaban
+Figure 4.2. After Insert of Balaban
 
 
 ***
 
-![milestone4third](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_4_Berkan/Delete)
+![milestone4third](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_4_Berkan/Delete.png)
 Figure 4.3. After Delete of Beat
 
 ***
@@ -30,5 +30,5 @@ Figure 4.5. After update of Çatı to Zöhre Usta
 
 ***
 
-![milestone4sixth](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Deltails Page for Update/Deleteall.png)
+![milestone4sixth](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_4_Berkan/Deleteall.png)
 Figure 4.6 After all rows deleted

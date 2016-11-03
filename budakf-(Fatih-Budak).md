@@ -13,7 +13,7 @@ Figure 4.1. Landmark Page
 ## Milestone 4
 ![budakf_milestone_1](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_4_Fatih/2-remove selected.PNG)
 
-Figure 4.2. After removed second row
+Figure 4.2. After removed third row
 
 ********
 

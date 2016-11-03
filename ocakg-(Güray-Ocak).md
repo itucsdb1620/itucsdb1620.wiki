@@ -1,4 +1,4 @@
-## Milestone 2
+# Milestone 2
 
 ![ocakg_milestone2_1] (http://i.hizliresim.com/bydBpG.png)
 Figure 2.1 Cafes & Restaurants page template
@@ -6,7 +6,7 @@ Figure 2.1 Cafes & Restaurants page template
 ![ocakg_milestone2_2] (http://i.hizliresim.com/dXAOD7.png)
 Figure 2.2 Travel Agencies page template
 
-## Milestone 4
+# Milestone 4
 
 ![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
 Figure 4.1 Initial Cafes & Restaurants table

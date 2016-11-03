@@ -29,9 +29,9 @@ Figure 4.5 After updating the values of Duck De Chine
 
 
 ![ocakg_milestone4_6] (http://i.hizliresim.com/pEZpJ0.png)
-Figure 4.6 Trying to delete The Ladbury and Duck De Chine
+Figure 4.6 Trying to delete The Ledbury and Duck De Chine
 
 
 ![ocakg_milestone4_7] (http://i.hizliresim.com/kENydW.png)
-Figure 4.7 After deleting The Ladbury and Duck De Chine
+Figure 4.7 After deleting The Ledbury and Duck De Chine
 

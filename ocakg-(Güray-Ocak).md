@@ -13,7 +13,7 @@ Figure 4.1 Initial Cafes & Restaurants table
 
 
 ![ocakg_milestone4_2] (http://i.hizliresim.com/6mALWP.png)
-Figure 4.2 Remove all cafes & restaurants
+Figure 4.2 Removing all cafes & restaurants
 
 
 ![ocakg_milestone4_3] (http://i.hizliresim.com/WbML3Y.png)

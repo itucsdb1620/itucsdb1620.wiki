@@ -47,7 +47,7 @@ Figure 5.2 Deleting Paris from Cities
 
 ![ocakg_milestone5_3] (http://i.hizliresim.com/zamkvY.png)
 Figure 5.3 Deleting Paris makes the City value of Le Cinq Restaurant "None", 
-           "Delete All" button makes all City values "None"
+           "Remove All" button makes all City values "None"
 
 ![ocakg_milestone5_4] (http://i.hizliresim.com/GPvAQ2.png)
 Figure 5.4 Adding Rome to Cities

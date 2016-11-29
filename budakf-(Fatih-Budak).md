@@ -43,9 +43,31 @@ Figure 5.6. After Remove Operation, Location Page.PNG
 ## Milestone 5
 ![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After remove operation in location, landmark page.PNG)
 
-Figure 5.6. After Remove Operation In Location, Landmark Page.PNG
+Figure 5.7. After Remove Operation In Location, Landmark Page.PNG
 
 ********
+
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After update operation, landmark page.PNG)
+
+Figure 5.8. After Update Operation, Landmark Page.PNG
+
+********
+
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After delete all operation in location, location page.PNG)
+
+Figure 5.9. After Delete All Operation  In Location, LocationPage.PNG
+
+********
+
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After delete all operation in location, landmark page.PNG)
+
+Figure 5.10. After Delete All Operation  In Location, Landmark Page.PNG
+
+********
+
 
 ## Milestone 4
 ![budakf_milestone_4](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_4/1-landmark.PNG)

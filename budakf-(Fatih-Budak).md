@@ -40,6 +40,12 @@ Figure 5.6. After Remove Operation, Location Page.PNG
 
 ********
 
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After remove operation in location, landmark page.PNG)
+
+Figure 5.6. After Remove Operation In Location, Landmark Page.PNG
+
+********
 
 ## Milestone 4
 ![budakf_milestone_4](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_4/1-landmark.PNG)

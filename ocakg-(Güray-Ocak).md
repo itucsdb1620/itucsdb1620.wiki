@@ -42,7 +42,7 @@ Figure 4.7 After deleting The Ledbury and Duck De Chine
 ![ocakg_milestone5_1] (http://i.hizliresim.com/JqpJrY.png)
 Figure 5.1 Initial Cities table
 
-![ocakg_milestone5_2] (http://i.hizliresim.com/OVR6nZ.png)
+![ocakg_milestone5_2] (http://i.hizliresim.com/77onga.png)
 Figure 5.2 Deleting Paris from Cities
 
 ![ocakg_milestone5_3] (http://i.hizliresim.com/zamkvY.png)

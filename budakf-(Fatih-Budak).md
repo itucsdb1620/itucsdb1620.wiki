@@ -26,6 +26,19 @@ Figure 5.4. After Insert Operation, Location Page.PNG
 
 ********
 
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After remove operation, landmark page.PNG)
+
+Figure 5.5. After Remove Operation, Landmark Page.PNG
+
+********
+
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After remove operation, location page.PNG)
+
+Figure 5.6. After Remove Operation, Location Page.PNG
+
+********
 
 
 ## Milestone 4

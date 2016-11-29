@@ -46,14 +46,14 @@ Figure 5.1 Initial Cities table
 Figure 5.2 Deleting Paris from Cities
 
 ![ocakg_milestone5_3] (http://i.hizliresim.com/zamkvY.png)
-Figure 5.3 Deleting Paris makes the City value of Le Cinq Restaurant "None"
+Figure 5.3 Deleting Paris makes the City value of Le Cinq Restaurant "None", 
            "Delete All" button makes all City values "None"
 
 ![ocakg_milestone5_4] (http://i.hizliresim.com/GPvAQ2.png)
 Figure 5.4 Adding Rome to Cities
 
 ![ocakg_milestone5_5] (http://i.hizliresim.com/yNPa8L.png)
-Figure 5.5 Adding Rome makes it selectable as City for Cafe/Rest and Festivals
+Figure 5.5 Adding Rome makes it selectable as City for Cafe/Rest and Festivals,
            Chiaha Harvest Fair of Rome was added here
 
 ![ocakg_milestone5_6] (http://i.hizliresim.com/6rZV7P.png)

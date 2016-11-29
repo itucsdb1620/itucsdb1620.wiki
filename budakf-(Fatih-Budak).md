@@ -5,6 +5,29 @@ Figure 5.1. Landmark Page
 
 ********
 
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/Before operations location page.PNG)
+
+Figure 5.2. Location Page
+
+********
+
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After insert operation, landmark page.PNG)
+
+Figure 5.3. After Insert Operation, Landmark Page
+
+********
+
+## Milestone 5
+![budakf_milestone_5](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_5/After insert operation, location page.PNG)
+
+Figure 5.4. After Insert Operation, Location Page.PNG
+
+********
+
+
+
 ## Milestone 4
 ![budakf_milestone_4](https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Fatih/Milestone_4/1-landmark.PNG)
 

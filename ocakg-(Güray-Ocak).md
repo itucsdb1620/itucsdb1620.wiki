@@ -39,23 +39,27 @@ Figure 4.7 After deleting The Ledbury and Duck De Chine
 
 #Milestone 5
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_1] (http://i.hizliresim.com/JqpJrY.png)
+Figure 5.1 Initial Cities table
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_2] (http://i.hizliresim.com/OVR6nZ.png)
+Figure 5.2 Deleting Paris from Cities
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_3] (http://i.hizliresim.com/zamkvY.png)
+Figure 5.3 Deleting Paris makes the City value of Le Cinq Restaurant "None"
+           "Delete All" button makes all City values "None"
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_4] (http://i.hizliresim.com/GPvAQ2.png)
+Figure 5.4 Adding Rome to Cities
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_5] (http://i.hizliresim.com/yNPa8L.png)
+Figure 5.5 Adding Rome makes it selectable as City for Cafe/Rest and Festivals
+           Chiaha Harvest Fair of Rome was added here
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_6] (http://i.hizliresim.com/6rZV7P.png)
+Figure 5.6 Changing Rome to Milano
 
-![ocakg_milestone4_1] (http://i.hizliresim.com/yV7rZL.png)
-Figure 4.1 Initial Cafes & Restaurants table
+![ocakg_milestone5_7] (http://i.hizliresim.com/WgVvAY.png)
+Figure 5.7 Updating Rome changes the city of Chiaha
+
+Also note that Cafe/Rest page and Festivals page works with exactly same logic and operations on them does not have an effect on Cities. These operations are not being shown here to prevent redundancy.

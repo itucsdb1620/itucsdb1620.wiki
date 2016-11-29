@@ -44,13 +44,13 @@ Figure 5.7 Place Details page for Uzunkopru
 
 ![milestone5eighth]
 (https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/updateplaces.png)
-Figure 5.8 Places Page after upade of Uzunkopru
+Figure 5.8 Places Page after update of Uzunkopru
 
 ***
 
 ![milestone5nineth]
 (https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/afterupdateplace.png)
-Figure 5.9 Entertainment Page after upade of Uzunkopru***
+Figure 5.9 Entertainment Page after update of Uzunkopru
 
 ***
 

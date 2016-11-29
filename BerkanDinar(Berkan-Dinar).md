@@ -1,3 +1,57 @@
+## Milestone 5
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/Entertainment_page.png)
+Figure 5.1 Entertainment Page
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/insert ent.png)
+Figure 5.2 After Insert of Ozturk to Entertainment Page
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/saracoglu.png)
+Figure 5.3 Entertainment Place Page for Sukru Saracoglu
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/updateent.png)
+Figure 5.4 Entertainment Page After of Sukru Saracoglu to Ulker***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/places.png)
+Figure 5.5 Places Page***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/insertplace.png)
+Figure 5.6 After the Insert of Besiktas to places page***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/placedetails.png)
+Figure 5.7 Place Details page for Uzunkopru***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/updateplaces.png)
+Figure 5.8 Places Page after upade of Uzunkopru***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/afterupdateplace.png)
+Figure 5.9 Entertainment Page after upade of Uzunkopru***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/deletetaksim.png)
+Figure 5.10 Places Page after delete of Taksim***
+
+***
+
+(https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_5_Berkan/entaftertaksim.png)
+Figure 5.11 Entertainment Page after delete of Taksim(Semerkent Bar was dropped because of referential integrity)***
+
 ## Milestone 2
 ![milestone4first]
 (https://github.com/itucsdb1620/itucsdb1620/blob/master/screenshots/Milestone_2_Berkan/M2.png)
